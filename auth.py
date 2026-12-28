@@ -112,7 +112,7 @@ class UserAuth:
         self,
         api_key: str = None,
         session_id: str = None,
-        require_linked: bool = True,
+        require_linked: bool = False,,
     ) -> Optional[str]:
         if session_id:
             session_info = await self.session_manager.get_session_status(session_id)

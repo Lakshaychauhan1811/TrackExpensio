@@ -759,26 +759,28 @@
         </main>
     </div>
 
-    <div id="authOverlay" class="auth-overlay">
+        <div id="authOverlay" class="auth-overlay">
         <div class="auth-card">
-            <h2><i class="fas fa-lock"></i> Sign in to continue</h2>
-            <p>For privacy and syncing, sign in before using TrackExpensio.</p>
+            <h2><i class="fas fa-wallet"></i> Welcome to TrackExpensio</h2>
+            <p>Start right away as a guest, or sign in with Google to keep your data synced across devices.</p>
             <div class="overlay-actions">
-                <button class="btn-primary" onclick="initiateGmailConnect()">
-                    <i class="fas fa-link"></i> Sync with Google
+                <button id="guestContinueBtn" class="btn-primary" onclick="continueAsGuest()">
+                    <i class="fas fa-user"></i> Continue as guest
                 </button>
-                <button class="btn-secondary" onclick="refreshSessionStatus()">
-                    <i class="fas fa-rotate"></i> I’ve connected
+                <button class="btn-secondary" onclick="initiateGmailConnect()">
+                    <i class="fas fa-link"></i> Sign in with Google
+                </button>
+                <button class="btn-text-link" onclick="refreshSessionStatus(true)">
+                    I've already signed in
                 </button>
             </div>
-            <button class="btn-text-link" onclick="continueAsGuest()">
-                Continue without signing in
-            </button>
             <small>Your data stays in your private MongoDB collection.</small>
+            <div class="auth-legal">
+                <a href="/privacy" target="_blank" rel="noopener">Privacy Policy</a> &middot;
+                <a href="/terms" target="_blank" rel="noopener">Terms of Service</a>
+            </div>
         </div>
     </div>
-
-    <!-- Modals -->
     <!-- API Key modal removed - using guest sessions now -->
 
     <!-- Add Income Modal -->

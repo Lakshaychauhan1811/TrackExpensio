@@ -2775,7 +2775,27 @@ a.sidebar-btn.sidebar-link {
     .quick-actions {
         margin-bottom: 1.5rem;
     }
-
+    
+/* Sign-in / guest overlay */
+.btn-text-link {
+    background: none;
+    border: none;
+    color: var(--primary);
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: 0.9rem;
+    padding: 0.25rem 0.5rem;
+}
+.btn-text-link:hover { opacity: 0.85; }
+.auth-card .btn-primary,
+.auth-card .btn-secondary { width: 100%; }
+.auth-legal {
+    margin-top: 1rem;
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+.auth-legal a { color: inherit; text-decoration: none; margin: 0 0.4rem; }
+.auth-legal a:hover { text-decoration: underline; }
     .secure-sync-card {
         margin-top: 1rem;
         padding: 1.25rem;
